@@ -1,1 +1,5 @@
-.
+
+* I created my Github account and learned how to use.
+* I agreed to use WhatsApp to communicate with all my group partners.
+* I also agreed to choose Xheni as our team leader and Eneida as our reporter.
+* I did some research about our project. 
