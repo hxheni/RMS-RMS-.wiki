@@ -1,4 +1,4 @@
-**Week 1 (13/03/2019 - 20/03/2019)**
+**Week 1 (11/03/2019 - 18/03/2019)**
 * This week after the division of the groups we took the contact numbers of each other and created a group on whats-app, the 
   tool through which we will constantly communicate with each other.
 * We discussed for several ideas for medium and large scale management systems. Every member of the group gave his idea 
@@ -9,3 +9,14 @@
 * Xheni is choosen team leader.
 * Eneida is choose to be the reporter.
 * Eneida wrote the meeting report1.
+* We planned our next meeting.
+
+
+**Week 2 (19/03/2019 - 25/03/2019)**
+* This week we all become familiar with github, we opened our accounts, the team leader added us to the RMS-RMS page,we 
+  all created our personal log on wiki to write what we will do.
+* We discussed a lot of things about our project and every team member entered to the research phase.
+* We scheduled a meeting with Era restaurant.
+* Eneida wrote the meeting report2.
+* We planned our next meeting.
+
