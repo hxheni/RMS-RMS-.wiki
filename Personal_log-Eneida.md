@@ -7,3 +7,12 @@ In the first meeting of W1, we only decided and clarified our basic tasks about 
 * I was chosen as The Reporter.
 * I wrote the meeting report 1.
 * Decided to meet once a week
+
+### **Week 2**
+
+* The second meeting consist that each team member has to be familiar with GitHub.
+* I opened a GitHub account.
+* I created a Personal_log in which we are going to write and describe individually our work done so far.
+* I and Xheni proposed some roles for other group members and we are chosen as Client Representative.
+* I did some research about our topic in order to be more familiar with it.
+* I made it possible to reach a contact with the Manager of Era Restaurant and Catering in order to schedule a meeting for the next week. 
