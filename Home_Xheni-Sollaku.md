@@ -2,12 +2,17 @@
 * This week after the division of the groups we took the contact numbers of each other and created a group on whats-app, the 
   tool through which we will constantly communicate with each other.
 * We discussed for several ideas for medium and large scale management systems. Every member of the group gave his idea 
-  about the project's topic. Visara gave the idea of iParking management, Xheni, Eneida, Erblin, Kei coincidentally gave the 
-  same idea of restaurant management and we all were discussing what should choose between them, after we made some analysis 
-  about which one have the most users we decided to choose the restaurant management. More specific Era restaurant 
-  management since it has many branches in Tirana.
-* Xheni is choosen team leader.
-* Eneida is choose to be the reporter.
+  about the project's topic:
+     * Eneida gave the idea of Kindergarten.
+     *  Erblin gave the idea of Hotel Management.
+     * Kei gave the idea of Library System 
+     *  Visara gave the idea of iParking management.
+     *  Xheni gave the idea of Restaurant Management.
+* We all were discussing what should choose between them, after we made some analysis 
+  about which one have the most users we all as a team decided to choose the Restaurant Management system. More specific 
+  Era restaurant and catering management since it has many branches in Tirana.
+* Xheni is chosen team leader.
+* Eneida is chosen to be the reporter.
 * Eneida wrote the meeting report1.
 * We planned our next meeting.
 
