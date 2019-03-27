@@ -10,7 +10,7 @@ In the first meeting of W1, we only decided and clarified our basic tasks about 
 
 ### **Week 2**
 
-* The second meeting consist that each team member has to be familiar with GitHub.
+ The second meeting consist that each team member has to be familiar with GitHub.
 * I opened a GitHub account.
 * I created a Personal_log in which we are going to write and describe individually our work done so far.
 * I and Xheni proposed some roles for other group members and we are chosen as Client Representative.
