@@ -16,3 +16,4 @@ In the first meeting of W1, we only decided and clarified our basic tasks about 
 * I and Xheni proposed some roles for other group members and we are chosen as Client Representative.
 * I did some research about our topic in order to be more familiar with it.
 * I made it possible to reach a contact with the Manager of Era Restaurant and Catering in order to schedule a meeting for the next week. 
+* I wrote the meeting report 1.
