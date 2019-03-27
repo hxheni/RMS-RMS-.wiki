@@ -1,1 +1,1 @@
-Welcome to the RMS-RMS- wiki!
+Welcome to the RMS - Restaurant Management System - wiki!
