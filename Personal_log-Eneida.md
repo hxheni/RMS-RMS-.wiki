@@ -7,6 +7,7 @@ In the first meeting of W1, we only decided and clarified our basic tasks about 
 * I wrote the meeting report 1.
 * Decided to meet once a week
 
+
 ### **Week 2**
  The second meeting consist that each team member has to be familiar with GitHub.
 * I opened a GitHub account.
