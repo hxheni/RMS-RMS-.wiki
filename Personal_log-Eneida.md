@@ -1,6 +1,6 @@
 ### **Week 1**
-* *  In the first meeting of W1, we only decided and clarified our basic tasks about the project and decided the project idea.
-* I created a WhatsApp group as a communication tool to share more ideas and to solve and to bring the team together*.
+* In the first meeting of W1, we only decided and clarified our basic tasks about the project and decided the project idea.
+* I created a WhatsApp group as a communication tool to share more ideas and to solve and to bring the team together.
 * I purposed the idea of Kindergarten Management System as a platform that provides: add and update workforce information and program details. In this way it helps both parents and teachers to update children's information.
 * I agreed with the team to proceed with Restaurant Management System (RMS)
 * I was chosen as The Reporter.
@@ -9,7 +9,7 @@
 
 
 ### **Week 2**
- * * The second meeting consist that each team member has to be familiar with GitHub.
+* The second meeting consist that each team member has to be familiar with GitHub.
 * I opened a GitHub account.
 * I created a Personal_log in which we are going to write and describe individually our work done so far.
 * I and Xheni proposed some roles for other group members and we are chosen as Client Representative.
