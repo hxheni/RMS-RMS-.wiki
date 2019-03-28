@@ -25,6 +25,6 @@ Week 2
 
 * I learned more about the github watching youtube tutorials and now it's easier for me to use it
 * As the editor of the group, I am responsible for all the mistakes happening during our work that's why I checked every personal log of every group member also the meeting reports to correct any mistake or give any advice regarding the project.
-* I created the personal log of Week 2
+* I created the personal log of Week 2 
 
  
