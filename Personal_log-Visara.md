@@ -3,7 +3,7 @@ Week 1 (11/03/2019 - 18/03/2019)
 * I agreed to use WhatsApp to communicate with all my group partners.
 * I also agreed to choose Xheni as our team leader and Eneida as our reporter.
 * I gave the idea of iParking Management.
-* And all as a group we decided to
+* And all as a group we decided to choose the Restaurant Management system.
 * I did some research about our project. 
 
 
@@ -11,4 +11,8 @@ Week 1 (11/03/2019 - 18/03/2019)
 
 
 Week 2 (21/03/2019 - 27/03/2019)
-* The second week I 
+* The second week we all decided to divide our work.
+* Me and my two group partners Kei Vrapi and Erblin Zekthi, are chosen as editors of our project.
+* I also proposed some question to ask Era's restaurant manager.
+* And as editor of the group me and my two group partners are responsible for the mistakes happening in the group, so we check every personal group and make sure that everything is going ok.
+* I created the personal log of the second Week.
