@@ -14,5 +14,19 @@
 * I created a Personal_log in which we are going to write and describe individually our work done so far.
 * I and Xheni proposed some roles for other group members and we are chosen as Client Representative.
 * I did some research about our topic in order to be more familiar with it.
-* I made it possible to reach a contact with the Owner of Era Restaurant and Catering , in order to schedule a meeting for the next week. 
+* I made it possible to reach a contact with the Owner of Era Restaurant, in order to schedule a meeting for the next week. 
 * I wrote the meeting report 2.
+
+### **Week 3**
+* As a team,we discussed about the division of the work and we formulated some questions that we will present at the meeting.
+* We (Xheni and Eneida) were choosen to represent the team at the meeting with Era's Manager.
+* During the discussion of W3 I gave several innovative ideas that we are going to include on the software system.
+* **For example:** When the client is going to make an order (one sandwich) the waiter is going to write on paper that order. To reduce time for the waiter ,I thought , at the application we can add the button of **QTY** (quantity of the products) (Sandwich QTY- 2). In this way we can replace paper with just a click on iPad.
+* This application is such a way to make things more easier for the staff.
+* The meeting was at 11:00 at Era (Vila )Restaurant, where we met one of the Managers and discussed about the questions and issues related with the project.
+* The Manager was very careful and helped us with specific information needed for our software system.
+ -The division of staff, how many chefs are there , the sanitary part was from a private company etc
+* I was engaged for the part of Non-functional Requirements
+* I gathered some information about the Manageability/Maintainability.In this part are included : Monitoring , Maintenance and Operations.
+* Also, I did some research for the part of Data Management and Standards Compliance.
+* I wrote the meeting report 3.
