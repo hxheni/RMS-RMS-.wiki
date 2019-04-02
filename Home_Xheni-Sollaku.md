@@ -30,7 +30,7 @@
 * We did our 3rd meeting.
 * We finished our questions that will help us to understood what our client's requirements about the software.
 * All of us gave idea about the software, what innovation will we bring. 
-* We made an appointment with the manager of Era Restaurant.
+* We made an appointment with the manager of Era Restaurant on Saturday at 11:00.
 * Eneida and Xheni did the interview with the manager of Era Restaurant.
 * We divided our jobs to start the requirements specifications.
 * We did the service/product description.
