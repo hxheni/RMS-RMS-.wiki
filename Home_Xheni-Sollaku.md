@@ -25,3 +25,16 @@
 * Eneida wrote the meeting report2.
 * We planned our next meeting.
 
+**Week 3 (28/03/2019 - 03/04/2019)**
+* This week we separated our duties.
+* We did our 3rd meeting.
+* We finished our questions that will help us to understood what our client's requirements about the software.
+* All of us gave idea about the software, what innovation will we bring. 
+* We made an appointment with the manager of Era Restaurant.
+* Eneida and Xheni did the interview with the manager of Era Restaurant.
+* We divided our jobs to start the requirements specifications.
+* We did the service/product description.
+* We all cover the requirements specifications: functional and non-functional requirements, user scenarios and sketch 
+  design.
+* Eneida wrote the meeting report3.
+* We scheduled the next meeting.
