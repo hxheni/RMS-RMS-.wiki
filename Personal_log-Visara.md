@@ -19,4 +19,6 @@ Week 2 (21/03/2019 - 27/03/2019)
 
 
 Week 3 (28/03/2019 - 03/04/2019)
-* This week we decided to
+* This week we discussed about the division of our work, and every member of the group has its own duty. 
+* And during the discussion with the other members of the group everyone of us gave different ideas that we are going to present on our software system.
+* I was responsible for the part of Non-Functional Requirement.
