@@ -14,5 +14,9 @@ Week 2 (21/03/2019 - 27/03/2019)
 * The second week we all decided to divide our work.
 * Me and my two group partners Kei Vrapi and Erblin Zekthi, are chosen as editors of our project.
 * I also proposed some question to ask Era's restaurant manager.
-* And as editor of the group me and my two group partners are responsible for the mistakes happening in the group, so we check every personal group and make sure that everything is going ok.
+* And as editor of the group me and my two group partners are responsible for the mistakes happening in the group, so we check every personal group and make sure that everything is going OK.
 * I created the personal log of the second Week.
+
+
+Week 3 (28/03/2019 - 03/04/2019)
+* This week we decided to
