@@ -5,7 +5,7 @@ Week 1 (11/03/2019 - 18/03/2019)
 * I gave the idea of iParking Management.
 * And all as a group we decided to choose the Restaurant Management system.
 * I did some research about our project. 
-
+*I created the personal log of the first Week.
 
 
 
@@ -22,3 +22,5 @@ Week 3 (28/03/2019 - 03/04/2019)
 * This week we discussed about the division of our work, and every member of the group has its own duty. 
 * And during the discussion with the other members of the group everyone of us gave different ideas that we are going to present on our software system.
 * I was responsible for the part of Non-Functional Requirement.
+* I gathered and selected the information that I needed for our project.
+* I created the personal log of the third Week.
