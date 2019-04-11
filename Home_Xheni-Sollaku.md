@@ -53,6 +53,8 @@
 * I did product/service description: product context,user characteristics,assumptions,constraints and dependencies.
 * I did non-functional requirements:user interface requirements, usability and performance(capacity,availability and 
   latency).
+
+
 **Week 4 (04/04/2019 - 10/04/2019)**
 * This week we get familiar with use cases diagrams.
 * We learned about activity diagrams, state diagrams,DFD and ERD diagrams, what they are, what they represent and how to 
