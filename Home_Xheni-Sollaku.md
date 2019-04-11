@@ -1,5 +1,6 @@
 **Week 1 (13/03/2019 - 20/03/2019)**
-* This week after the division of the groups we took the contact numbers of each other and created a group on whats-app, the tool through which we will constantly communicate with each other.
+* This week after the division of the groups we took the contact numbers of each other and created a group on whats-app, 
+  the tool through which we will constantly communicate with each other.
 * We discussed for several ideas for medium and large scale management systems. Every member of the group gave his idea 
   about the project's topic:
      * Eneida gave the idea of Kindergarten.
@@ -52,3 +53,11 @@
 * I did product/service description: product context,user characteristics,assumptions,constraints and dependencies.
 * I did non-functional requirements:user interface requirements, usability and performance(capacity,availability and 
   latency).
+**Week 4 (04/04/2019 - 10/04/2019)**
+* This week we get familiar with use cases diagrams.
+* We learned about activity diagrams, state diagrams,DFD and ERD diagrams, what they are, what they represent and how to 
+  create them and make part of our project.
+* We made some research and made some use cases and SELAB to e more familiar with them.
+* We represented some ideas how to create those diagrams.
+* Eneida wrote meeting report4.
+* We planned our next meeting.
