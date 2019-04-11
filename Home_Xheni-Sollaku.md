@@ -1,13 +1,12 @@
 **Week 1 (13/03/2019 - 20/03/2019)**
-* This week after the division of the groups we took the contact numbers of each other and created a group on whats-app, the 
-  tool through which we will constantly communicate with each other.
+* This week after the division of the groups we took the contact numbers of each other and created a group on whats-app, the tool through which we will constantly communicate with each other.
 * We discussed for several ideas for medium and large scale management systems. Every member of the group gave his idea 
   about the project's topic:
      * Eneida gave the idea of Kindergarten.
-     *  Erblin gave the idea of Hotel Management.
+     * Erblin gave the idea of Hotel Management.
      * Kei gave the idea of Library System 
-     *  Visara gave the idea of iParking management.
-     *  Xheni gave the idea of Restaurant Management.
+     * Visara gave the idea of iParking management.
+     * Xheni gave the idea of Restaurant Management.
 * We all were discussing what should choose between them, after we made some analysis 
   about which one have the most users we all as a team decided to choose the Restaurant Management system. More specific 
   Era restaurant and catering management since it has many branches in Tirana.
@@ -21,7 +20,12 @@
 * This week we all become familiar with github, we opened our accounts, the team leader added us to the RMS-RMS page,we 
   all created our personal log on wiki to write what we will do.
 * We discussed a lot of things about our project and every team member entered to the research phase.
-* We scheduled a meeting with Era restaurant.
+* I create my account on github, created our repositories RMS-RMS.
+* I explained and helped the group how to open their own accounts.
+* I collaborate them to RMS.
+* We decide to schedule a meeting with Era restaurant.
+* I and Eneida contact the secretary of Era restaurant for any possible appointment.
+* I made a list of questions to ask the manager of Era that will help us to do the software application.
 * Eneida wrote the meeting report2.
 * We planned our next meeting.
 
@@ -30,7 +34,13 @@
 * We did our 3rd meeting.
 * We finished our questions that will help us to understood what our client's requirements about the software.
 * All of us gave idea about the software, what innovation will we bring. 
-* We made an appointment with the manager of Era Restaurant on Saturday at 11:00.
+* I gave the idea of putting a tablet in every table, in this way the clients of Era will not have to wait for the waiter 
+  and the time served will reduce, but after some discussions I thought that this will cost money to the business so we 
+  turned down this idea.
+* I suggested a system that will cover all employees started with the waiter, bartender, cookers, accountant, manager, 
+  owner and also suppliers. The waiter will take the order which will directly through the application will go to 
+  bartender, cookers and so on. Everyone will be connected directly.
+* I and Eneida made an appointment with the manager of Era Restaurant on Saturday at 11:00.
 * Eneida and Xheni did the interview with the manager of Era Restaurant.
 * We divided our jobs to start the requirements specifications.
 * We did the service/product description.
@@ -38,3 +48,7 @@
   design.
 * Eneida wrote the meeting report3.
 * We scheduled the next meeting.
+* I did the executive summary: project overview, purpose and scope of this specification.
+* I did product/service description: product context,user characteristics,assumptions,constraints and dependencies.
+* I did non-functional requirements:user interface requirements, usability and performance(capacity,availability and 
+  latency).
