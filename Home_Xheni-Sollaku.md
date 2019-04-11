@@ -63,3 +63,7 @@
 * We represented some ideas how to create those diagrams.
 * Eneida wrote meeting report4.
 * We planned our next meeting.
+* I got familiar with use cases diagrams.
+* I understood how to create diagrams for our project.
+* I read selab and uses cases and gave my idea to solve the cases.
+* I started to do some research and to divide work for fulfillment of our diagrams.
