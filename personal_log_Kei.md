@@ -15,4 +15,17 @@
 * My job as a editor in the group is to check and correct the mistakes for every personal log and meeting report and give advices or ideas for the project.
 * I created my personal log for week 2. 
 
+Week 3
+* This week all my team seperate the dutties that we have.
+* For us this was our 3rd meeting.
+* We talked about the software because now the things are more easy than first and second week.
+* Now we are ready to know and bring the best innovation for our client so in this way he can be impressed.
+* I gave the idea of putting two or three machines , like vending machines were the clients can order the breakfast from 8am to 1pm and there will be just one waiter or two maybe that is going to help the clients for the orders that they ordered in machines and drinks that they need. We are discussing about this idea.
+* Also i suggested that in the kitchen were will be the staff that will take care about cooking , we are going to put some new technology like Tv with touch mode so the order that make the client from 8am to 1 pm and the order that make the waiter from 1 pm to 1 am will go directly there so there won`t be any bill for the cookers everything with high technology. This idea was very immpresive so we think that we are going to take care about this.
+* During this days me and Erblin helped each other with sketches and also we did functional requirements.* 
+* Me and Erblin did the user scenarios.
+* We schedule the next meeting.
+
+
+
 
