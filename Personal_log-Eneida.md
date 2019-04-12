@@ -30,3 +30,12 @@
 * I gathered some information about the Manageability/Maintainability.In this part are included : Monitoring , Maintenance and Operations.
 * Also, I did some research for the part of Data Management and Standards Compliance.
 * I wrote the meeting report 3.
+
+### **Week 4**
+For the week 4 I wrote the Meeting Report.
+I got familiar with use cases and diagrams.
+Also as we discussed about these diagrams, I studied for each one and what to include in the project.
+I gave some ideas in relation with uses cases of selab and with the other diagrams.
+I learned about : activity,state, DFD and ERD diagrams.
+I worked with SELAB.
+I collected some data and information about Era Restaurant that I’m going to use later for the diagrams.
