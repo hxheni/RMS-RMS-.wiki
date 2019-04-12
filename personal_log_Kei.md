@@ -27,5 +27,16 @@ Week 3
 * We schedule the next meeting.
 
 
+WeeK 4
+* This week we discuss about cases diagrams , learned how they are and for what to use them.
+* We discuss with each other about this diagrams and gave some ideas how to create this diagrams.
+* We learned about activity diagrams,state diagrams.
+* We learned about DFD and ERD diagrams
+* We made some research about use cases and SELAB in this way we can be familiar with them.
+* We planned our next meeting.
+* I got some skills in all the types of the diagrams that we discussed, i searches for the SELAB and use cases so in this way i can be prepared for what i`m going to do this week.
+* i gave my ideas for this part of the work that we are going to do this week.
+
+
 
 
