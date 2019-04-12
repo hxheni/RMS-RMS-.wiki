@@ -32,13 +32,13 @@ Week 4 (04/04/2019 - 10/04/2019)
 
   * The 4th week I got familiar with use cases and diagrams.
 
-* We learned about state diagrams, activity diagrams, ERD diagrams and DFD diagram.
+ * We learned about state diagrams, activity diagrams, ERD diagrams and DFD diagram.
 
-* We as a group, discussed about the new things that we learned and also everyone of us studied about the diagrams and what  should we include on our project.
+ * We as a group, discussed about the new things that we learned and also everyone of us studied about the diagrams and what  should we include on our project.
 
- *Another thing that we discussed with the members of the group was how we should use them on project and how we will 
+ * Another thing that we discussed with the members of the group was how we should use them on project and how we will 
  divide our work.
 
- *I also made some research about, and started working with some cases and SELAB, to be more in.
+ * I also made some research about, and started working with some cases and SELAB, to be more in.
 
- *I created the personal log of the fourth Week.
+ * I created the personal log of the fourth Week.
