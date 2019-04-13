@@ -27,4 +27,15 @@ Week 2
 * As the editor of the group, I am responsible for all the mistakes happening during our work that's why I checked every personal log of every group member also the meeting reports to correct any mistake or give any advice regarding the project.
 * I created the personal log of Week 2 
 
+Week 3 
+
+* We made our 3 rd metting.
+* We seperated the dutties and i have to work in group with Kei.
+* Now we are familiarized with the project and its things.
+* We are trying to bring the best mode of innovations for this project.
+* I was agreed with the idea of Kei for the machines and the Tv with touch in the kitchen for the staff inside ,so in this way we can coperate like Americans because this is the model or the system that they use and it s very comfortable for the clients. 
+* Also i upgraded some parts of this idea so i think that we are going to decide for this part.
+* I and Kei helped each other with sketches and also we did functional requirements and user scenarios.
+* We schedule the next meeting.
+
  
