@@ -38,4 +38,15 @@ Week 3
 * I and Kei helped each other with sketches and also we did functional requirements and user scenarios.
 * We schedule the next meeting.
 
+Week 4
+
+* For us this is our 4 metting.
+* New innovation for us are the diagrams so I got familiar with use cases and diagrams.
+* We disscused in team for this diagrams and i start to search about them so in this way i know for what to use and what they do in many cases.
+* I learned what SELAB was and i started to program or gave ideas about this one.
+* I learned about activity state, DFD and ERD diagrams.
+* From the data and information that we collected about Era Restaurant i m trying to put some of my ideas.
+* I made my four personal log. 
+* We scheduled the next meetting.
+
  
