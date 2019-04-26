@@ -42,4 +42,9 @@
 * I worked with SELAB.
 * I collected some data and information about Era Restaurant that I’m going to use later for the diagrams.
 ***
-
+### **Week 5**
+* We separated our duties related with Diagrams.
+* I did some research and collected data needed for this topic and presented during the meeting 5.
+* I have in charge the DFD diagrams (4 levels).
+* I have to accomplish all levels (0,1,2,3,4) of DFD diagrams , in cooperation with 2 other members.
+* I wrote the Meeting Report 5.
