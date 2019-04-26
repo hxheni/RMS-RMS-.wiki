@@ -75,5 +75,6 @@
 * We decide that state diagrams and activity diagrams and ERD diagrams will be accomplish by Kei and Erlbin. Eneida, Visara and Xheni will do the DFD diagrams (4 levels).
 * I have the duty to do the DFD diagrams till level 4 with the two other members of the group.
 * I started to have a more detailed research about my diagram and to mark out the things that will help me to do the DFD diagram.
+* I collected most of the data that needs me to fulfill the requirements of the DFD diagrams.
 * Eneida wrote the meeting report 5.
 * We planned our next meeting.
