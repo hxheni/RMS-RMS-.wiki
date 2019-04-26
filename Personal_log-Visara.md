@@ -42,3 +42,20 @@ Week 4 (04/04/2019 - 10/04/2019)
  * I also made some research about, and started working with some cases and SELAB, to be more in.
 
  * I created the personal log of the fourth Week.
+
+
+Week 5 (24/04/2019 - 01/05/2019)
+
+* We as  group this week discussed how to continue with our project, and also to divide the tasks between the members of the group.
+
+* In this stage where we are, we also discussed about the diagrams and what we have to do.
+
+* After we had our meeting we decided that Visara, Xheni and Eneida will do the DFD diagrams(4 levels) and the other part (state diagrams, activity diagrams and ERD diagrams) will be accomplished by Kei and Erblin.
+
+
+* So I and my two group partners are responsible for the DFD diagrams.
+
+* We planned our next meeting.
+
+* I created the personal log of the fifth week. 
+
