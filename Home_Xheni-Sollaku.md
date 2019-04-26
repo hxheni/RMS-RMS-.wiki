@@ -69,7 +69,7 @@
 * I started to do some research and to divide work for fulfillment of our diagrams.
 
 
-**Week 5 24/04/2019 - 01/05/2019**
+**Week 5 (24/04/2019 - 01/05/2019)**
 * This week we discussed what we have done so far and what is to be done till the next meeting.
 * We discussed about this phase of our project and how to separate the duties for the uml diagrams that needs to be accomplish.
 * We decide that state diagrams and activity diagrams and ERD diagrams will be accomplish by Kei and Erlbin. Eneida, Visara and Xheni will do the DFD diagrams (4 levels).
