@@ -67,3 +67,13 @@
 * I understood how to create diagrams for our project.
 * I read selab and uses cases and gave my idea to solve the cases.
 * I started to do some research and to divide work for fulfillment of our diagrams.
+
+
+**Week 5 24/04/2019 - 01/05/2019**
+* This week we discussed what we have done so far and what is to be done till the next meeting.
+* We discussed about this phase of our project and how to separate the duties for the uml diagrams that needs to be accomplish.
+* We decide that state diagrams and activity diagrams and ERD diagrams will be accomplish by Kei and Erlbin. Eneida, Visara and Xheni will do the DFD diagrams (4 levels).
+* I have the duty to do the DFD diagrams till level 4 with the two other members of the group.
+* I started to have a more detailed research about my diagram and to mark out the things that will help me to do the DFD diagram.
+* Eneida wrote the meeting report 5.
+* We planned our next meeting.
