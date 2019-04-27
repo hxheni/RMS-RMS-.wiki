@@ -38,6 +38,7 @@ WeeK 4
 * i gave my ideas for this part of the work that we are going to do this week.
 
 Week 5 
+
 *This week all our team discussed for what we worked till today and how uor progress is going to continue.
 * in more details we tried to sepereta our duties for this week
 * All together seperated the work.
