@@ -37,6 +37,15 @@ WeeK 4
 * I got some skills in all the types of the diagrams that we discussed, i searches for the SELAB and use cases so in this way i can be prepared for what i`m going to do this week.
 * i gave my ideas for this part of the work that we are going to do this week.
 
+Week 5 
+*This week all our team discussed for what we worked till today and how uor progress is going to continue.
+* in more details we tried to sepereta our duties for this week
+* All together seperated the work.
+* Me and Erblin have to do the state diagram, activity diagram and Erd Diagrams and the other part of the group have to do DFD diagrams (4 level).
+* i started to do some researches for the diagrams so i think that this research is going to be helpfgul for me.
+* i also collected information so it is going to be easier for me.
+* Eneida wrote our 5 meeting report.
+* We together planned our next meeting.
 
 
 
