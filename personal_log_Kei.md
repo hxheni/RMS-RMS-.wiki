@@ -39,12 +39,12 @@ WeeK 4
 
 Week 5 
 
-*This week all our team discussed for what we worked till today and how uor progress is going to continue.
-* in more details we tried to sepereta our duties for this week
+* This week all our team discussed for what we worked till today and how uor progress is going to continue.
+* In more details we tried to sepereta our duties for this week
 * All together seperated the work.
 * Me and Erblin have to do the state diagram, activity diagram and Erd Diagrams and the other part of the group have to do DFD diagrams (4 level).
-* i started to do some researches for the diagrams so i think that this research is going to be helpfgul for me.
-* i also collected information so it is going to be easier for me.
+* I started to do some researches for the diagrams so i think that this research is going to be helpfgul for me.
+* I also collected information so it is going to be easier for me.
 * Eneida wrote our 5 meeting report.
 * We together planned our next meeting.
 
