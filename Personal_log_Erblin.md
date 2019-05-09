@@ -45,8 +45,26 @@ Week 4
 * We disscused in team for this diagrams and i start to search about them so in this way i know for what to use and what they do in many cases.
 * I learned what SELAB was and i started to program or gave ideas about this one.
 * I learned about activity state, DFD and ERD diagrams.
-* From the data and information that we collected about Era Restaurant i m trying to put some of my ideas.
+* From the data and information that we collected about Era Restaurant i'm trying to put some of my ideas.
 * I made my four personal log. 
 * We scheduled the next meetting.
+
+Week 5 
+
+* In the week 5 we conducted our fifth meeting at one coffe of the city.
+* After discussing about our dutties, we decided that me and Kei will take care for the Activity Diagrams, State Diagrams and ERD Diagrams, while Visara, Xheni and Eneida will take care about the 4 levels of DFD Diagrams.
+* Me and Kei started giving ideas and drawing in paper some sketches about how the activity and state diagrams are going to be modeled.
+* I browsed some slides and tutorials on the internet about uml diagrams and now I think I'm getting familiar with it because it's going very well with the building of our diagrams.
+* I made my fifth personal log.
+* We scheduled the next meeting.
+
+Week 6
+
+* In the week 6 we conducted our sixth meeting. 
+* After professor told us that we had to add extended user scenarios despite the uml diagrams, we worked all together and made a lot of user scenarios to simplify much more the development of our project.
+* Right now I am working with ERD Diagram, it's harder than other diagrams but Kei is helping me so until Sunday, which is the deadline day, everything will be ready and allright.
+* Also I am browsing some slides on the Database Management System subject that we have studied last year, and it is resulting very helpful for the build of the diagrams.
+* I made my sixth personal log.
+* We scheduled the next meeting.
 
  
