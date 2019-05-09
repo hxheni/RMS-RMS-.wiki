@@ -40,7 +40,7 @@ Week 3
 
 Week 4
 
-* For us this is our 4 metting.
+* For us this is our 4th metting.
 * New innovation for us are the diagrams so I got familiar with use cases and diagrams.
 * We disscused in team for this diagrams and i start to search about them so in this way i know for what to use and what they do in many cases.
 * I learned what SELAB was and i started to program or gave ideas about this one.
