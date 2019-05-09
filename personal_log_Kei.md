@@ -48,5 +48,18 @@ Week 5
 * Eneida wrote our meeting report 5.
 * We together planned our next meeting.
 
+Week 6
+
+* This week we discussed about the diagrams that we are working for.
+* Me and Erblin are taking care of state diagram , activity diagram and Erd diagram.
+* we are trying to clear this sector so the other part of the group can continue with the DFD diagrams (level 4).
+* i made a lot of researches for diagrams but it s a little bit hard to procced on this diagrams.
+* The problem is that we are finding some problems in this category.
+* Eneida is going to write the report 6 this days.
+* we planned to meet tomorrow so we can connect the work the we did.
+ 
+
+
+
 
 
