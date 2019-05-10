@@ -5,7 +5,7 @@ Week 1 (11/03/2019 - 18/03/2019)
 * I gave the idea of iParking Management.
 * And all as a group we decided to choose the Restaurant Management system.
 * I did some research about our project. 
-*I created the personal log of the first Week.
+* I created the personal log of the first Week.
 
 
 
@@ -58,4 +58,23 @@ Week 5 (24/04/2019 - 01/05/2019)
 * We planned our next meeting.
 
 * I created the personal log of the fifth week. 
+
+
+Week 6 (02/05/2019-08/05/2019)
+
+* On our weekly meeting, we discussed about all we have done so far and also we discussed about the diagrams.
+
+* Visara, Xheni and Eneida were responsible of creating DFD diagrams (till level 4).
+
+* Kei and Erblin were responsible of forming the state and active diagrams.
+
+* We also  discussed to conclude our extended scenarios and use cases.
+
+* Everyone of us proposed some extra use cases and have started to fulfill the DFD diagrams according to use cases and scenarios.
+
+* Eneida wrote meeting Report 6.
+
+* We planned our next meeting.
+
+* I created personal log of the sixth week.
 
