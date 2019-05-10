@@ -9,7 +9,7 @@
 * I wrote the meeting report 1.
 * Decided to operate with Era Restaurant and Catering and to meet once a week.
 
-
+***
 ### **Week 2**
 * The second meeting consist that each team member has to be familiar with GitHub.
 * I opened a GitHub account.
@@ -19,6 +19,7 @@
 * I made it possible to reach a contact with the Owner of Era Restaurant, in order to schedule a meeting for the next week. 
 * I wrote the meeting report 2.
 
+***
 ### **Week 3**
 * As a team,we discussed about the division of the work and we formulated some questions that we will present at the meeting.
 * We (Xheni and Eneida) were choosen to represent the team at the meeting with Era's Manager.
@@ -33,6 +34,7 @@
 * Also, I did some research for the part of Data Management and Standards Compliance.
 * I wrote the meeting report 3.
 
+***
 ### **Week 4**
 * For the week 4 I wrote the Meeting Report.
 * I got familiar with use cases and diagrams.
@@ -41,6 +43,7 @@
 * I learned about : activity,state, DFD and ERD diagrams.
 * I worked with SELAB.
 * I collected some data and information about Era Restaurant that I’m going to use later for the diagrams.
+
 ***
 ### **Week 5**
 * We separated our duties related with Diagrams.
@@ -51,8 +54,8 @@
 
 ***
 ### ** Week 6**
-For this week I wrote the Meeting Report.
-We had a discussion about our work in those diagrams.
-I got familiar with State, Active and DFD diagrams
-My duty was to create DFD diagrams (including the 4th levels).
-I gave some ideas related with scenarios and use cases in order to fullfill the DFD diagrams.
+* For this week I wrote the Meeting Report.
+* We had a discussion about our work in those diagrams.
+* I got familiar with State, Active and DFD diagrams
+* My duty was to create DFD diagrams (including the 4th levels).
+* I gave some ideas related with scenarios and use cases in order to fullfill the DFD diagrams.
