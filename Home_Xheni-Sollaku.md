@@ -78,3 +78,13 @@
 * I collected most of the data that needs me to fulfill the requirements of the DFD diagrams.
 * Eneida wrote the meeting report 5.
 * We planned our next meeting.
+
+
+**Week 6 (02/05/2019-08/05/2019)**
+* This week we discussed about our diagrams, where we are, what have we done so far.
+* Kei and Erblin has the duty of forming the state and active diagrams.
+* Xheni, Eneida and Visara had the duty of creating DFD digram (till level 4).
+* We discussed to conclude our extended scenarios and use cases.
+* I have proposed some extra use cases and have started to fullfill the DFD diagrams according to use cases and scenarios.
+* Eneida wrote meeting report6.
+* We planned our next meeting.
