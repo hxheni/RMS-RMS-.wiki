@@ -88,3 +88,5 @@
 * I have proposed some extra use cases and have started to fullfill the DFD diagrams according to use cases and scenarios.
 * Eneida wrote meeting report6.
 * We planned our next meeting.
+
+**Week 7 (09/05/2019 - 13/05/2019)**
