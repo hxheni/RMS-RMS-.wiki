@@ -90,4 +90,4 @@
 * We planned our next meeting.
 
 **Week 7 (09/05/2019 - 13/05/2019)**
-* I have finished all DFD diagrams level 0(sketches).
+* I have finished all DFD diagrams(sketches).
