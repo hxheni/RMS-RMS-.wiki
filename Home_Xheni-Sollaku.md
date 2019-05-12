@@ -1,4 +1,4 @@
-* **Week 1 (13/03/2019 - 20/03/2019)**
+* * **Week 1 (13/03/2019 - 20/03/2019)**
 * This week after the division of the groups we took the contact numbers of each other and created a group on whats-app, 
   the tool through which we will constantly communicate with each other.
 * We discussed for several ideas for medium and large scale management systems. Every member of the group gave his idea 
@@ -90,4 +90,8 @@
 * We planned our next meeting.
 
 **Week 7 (09/05/2019 - 13/05/2019)**
+* We concluded our Uml diagrams and extended use cases and scenarios.
+* We completed our draft2.
 * I have finished all DFD diagrams(sketches).
+* I finished and upload Component diagrams.
+* I wrote the week7.
