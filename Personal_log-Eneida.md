@@ -1,7 +1,5 @@
 
 ***
-
-***
 ### **Week 1**
 * In the first meeting of W1, we only decided and clarified our basic tasks about the project and decided the project idea.
 * I created a WhatsApp group "Software Engineering Project" as a communication tool to share more ideas and to bring the team together.
