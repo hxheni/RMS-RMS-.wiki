@@ -65,4 +65,5 @@
 * I got familiar with draw.io in order to complete my Diagrams.
 * I worked with DFD Diagrams (4 levels) and uploaded them in GitHub (png and xml).
 * I finished and uploaded Sequence Diagrams of Admin, Cooker, Waiter, Bartender, Supplier, Employee and Accountant.
+* My duty was to collect all Diagrams of each team member and to put them in one folder together in order to check them correctly.
 * I wrote the Meeting Report 7.
