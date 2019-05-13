@@ -94,4 +94,6 @@
 * We completed our draft2.
 * I have finished all DFD diagrams(sketches).
 * I finished and upload Component diagrams.
+* I fulfilled and upload the ERD diagram.
+* I used the web page draw.io to do my duties.
 * I wrote the week7.
