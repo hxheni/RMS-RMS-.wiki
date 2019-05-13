@@ -64,5 +64,5 @@
 ### **Week 7**
 * I got familiar with draw.io in order to complete my Diagrams.
 * I worked with DFD Diagrams (4 levels) and uploaded them in GitHub (png and xml).
-* I finished and uploaded Sequence Diagrams.
+* I finished and uploaded Sequence Diagrams of Admin,Cooker,Waiter,Bartender,Supplier,Employee and Accountant.
 * I wrote the Meeting Report 7.
