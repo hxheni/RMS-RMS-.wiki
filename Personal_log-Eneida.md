@@ -1,5 +1,7 @@
 
 ***
+
+***
 ### **Week 1**
 * In the first meeting of W1, we only decided and clarified our basic tasks about the project and decided the project idea.
 * I created a WhatsApp group "Software Engineering Project" as a communication tool to share more ideas and to bring the team together.
@@ -59,3 +61,10 @@
 * I got familiar with State, Active and DFD diagrams
 * My duty was to create DFD diagrams (including the 4th levels).
 * I gave some ideas related with scenarios and use cases in order to fullfill the DFD diagrams.
+
+***
+### **Week 7**
+* I got familiar with draw.io in order to complete my Diagrams.
+* I worked with DFD Diagrams (4 levels) and uploaded them in GitHub (png and xml).
+* I finished and uploaded Sequence Diagrams.
+* I wrote the Meeting Report 7.
