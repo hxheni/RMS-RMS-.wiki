@@ -78,3 +78,18 @@ Week 6 (02/05/2019-08/05/2019)
 
 * I created personal log of the sixth week.
 
+
+Week 7 (09/05/2019 - 13/05/2019)
+
+* This week we finished our UML diagrams and extended use case and scenarios.
+
+* Also this week was our second draft.
+
+* During those weeks I finished the Object Diagrams, Collaboration Diagrams, and the Class Diagrams.
+
+* As professor said, I used the web page draw.io to fulfill my duties.
+
+* I created the personal log for the 8th week.
+
+
+
