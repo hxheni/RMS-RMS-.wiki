@@ -87,7 +87,7 @@ Week 7 (09/05/2019 - 13/05/2019)
 
 * During those weeks I finished the Object Diagrams, Collaboration Diagrams, and the Class Diagrams.
 
-* As professor said, I used the web page draw.io to fulfill my duties.
+* As professor said, I used the web page draw.io to fullfill my duties.
 
 * I created the personal log for the 8th week.
 
