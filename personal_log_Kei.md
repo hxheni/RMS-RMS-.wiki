@@ -57,6 +57,15 @@ Week 6
 * The problem is that we are finding some problems in this category.
 * Eneida is going to write the report 6 this days.
 * we planned to meet tomorrow so we can connect the work the we did.
+
+Week 7
+
+* We completed our draft 2.
+* i wrote the week 7.
+* I finished my duties for state diagram, activity diagram and Erd diagram.
+* I used the web page draw.io for the diagrams.
+* We concluded our UML diagrams and extended use cases and scenarios.
+* I sent all my work to Xheni so she can upload that.
  
 
 
