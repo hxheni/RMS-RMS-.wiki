@@ -67,4 +67,16 @@ Week 6
 * I made my sixth personal log.
 * We scheduled the next meeting.
 
+Week 7
+
+* We concluded our UML diagrams and extended use cases and the whole scenarios.
+* We completed our draft 2.
+* I have finished all Activity Diagrams and State Diagrams together with Kei.
+* I finished and uploaded Activity Diagrams.
+* I used the web page Draw.io to finish all the diagrams.
+* I wrote my seventh personal log.
+* I edited the draft 2 document.
+* We met together in the coffee to compare our diagrams and to improve those.
+* We scheduled the next meeting.
+
  
