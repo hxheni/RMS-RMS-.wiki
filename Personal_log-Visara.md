@@ -43,8 +43,25 @@ Week 4 (04/04/2019 - 10/04/2019)
 
  * I created the personal log of the fourth Week.
 
+Week 5 (11/04/2019 - 18/04/2019)
 
-Week 5 (24/04/2019 - 01/05/2019)
+* As it was midterm week, we just was focus on our exams.
+
+Week 6 (19/04/2019 - 24/04/2019)
+
+* We as a group made a discussion about what we have done and what have to be done for the next week.
+
+* And of course everyone of us gave ideas about diagrams and also we separated our duties.
+
+* I started to read and and to receive all the information and knowledge about all the diagrams that we had.
+
+* And we choose draw.io, is a program that helps us to create the diagrams.
+
+* I created the personal log of the 6th week.
+ 
+
+
+Week 7 (24/04/2019 - 01/05/2019)
 
 * We as  group this week discussed how to continue with our project, and also to divide the tasks between the members of the group.
 
@@ -57,10 +74,10 @@ Week 5 (24/04/2019 - 01/05/2019)
 
 * We planned our next meeting.
 
-* I created the personal log of the fifth week. 
+* I created the personal log of the 7th week. 
 
 
-Week 6 (02/05/2019-08/05/2019)
+Week 8 (02/05/2019-08/05/2019)
 
 * On our weekly meeting, we discussed about all we have done so far and also we discussed about the diagrams.
 
@@ -76,10 +93,10 @@ Week 6 (02/05/2019-08/05/2019)
 
 * We planned our next meeting.
 
-* I created personal log of the sixth week.
+* I created personal log of the 8th week.
 
 
-Week 7 (09/05/2019 - 13/05/2019)
+Week 9 (09/05/2019 - 13/05/2019)
 
 * This week we finished our UML diagrams and extended use case and scenarios.
 
@@ -89,7 +106,20 @@ Week 7 (09/05/2019 - 13/05/2019)
 
 * As professor said, I used the web page draw.io to fullfill my duties.
 
-* I created the personal log for the 8th week.
+* I created the personal log for the 9th week.
+
+
+Week 10 (16/05/2019 - 22/05/2019)
+
+* This week we finished our second draft of the project.
+
+* Everyone of us worked hard, and every member of the group finished successfully their duty.
+
+* I was responsible for Object Diagrams, Collaboration Diagrams and the Class Diagrams.
+
+* We also discussed and we gave some ideas about the Database of our Software Engineering Project.
+
+* I created the personal log for the 10th week.  
 
 
 
