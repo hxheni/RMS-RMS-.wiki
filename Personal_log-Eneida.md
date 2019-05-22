@@ -63,28 +63,32 @@
 ***
 ### **Week 7**
 * I got familiar with draw.io in order to complete my Diagrams.
-* I worked with DFD Diagrams (4 levels) and uploaded them on GitHub (png and xml).
-* I finished and uploaded Sequence Diagrams of Admin, Cooker, Waiter, Bartender, Supplier, Employee and Accountant.
-* My duty was to collect all Diagrams of each team member and to put them in one folder together in order to check them correctly and to upload them on GitHub.
+* I worked with DFD Diagrams (4 levels) and Sequence Diagrams.
+* My duty is to collect all Diagrams of each team member and to put them in one folder together in order to check them correctly and to upload them on GitHub.
+* I made some research about diagrams I have to complete.
 * I wrote the Meeting Report 7.
 
 ***
 ### **Week 8**
-* I gave some ideas about the database of our website.
-* I worked about Draft 2.
+* I finished DFD 4 levels and Sequence Diagrams and uploaded them on GitHub (png and xml).
+* I finished and uploaded Sequence Diagrams of Admin, Cooker, Waiter, Bartender, Supplier, Employee and Accountant.
 * I completed my work during the deadline.
+* I collected all documentations needed for Draft 2.
 * I wrote the Meeting Report 8.
 
 ***
 ### **Week 9**
 * I collected and uploaded the Requirement Specification Draft 2.
 * I finished all of my duties related with our project.
-* I was in charge of DFD and State Diagrams.
+* I uploaded and edited again Draft 2.
+* I finished my diagrams and helped the others to upload their files on GitHub.
+* I was in charge of DFD and Sequence Diagrams.
 * I wrote the Meeting Report 9. 
 
 ***
 ### **Week 10**
-* I edited the document.
-* I printed out Draft 2.
-* I finished my diagrams and helped the others to upload their work on GitHub.
+* I edited the document folder.
+* I review and uploaded again draft 2.
+* I worked with Xheni about DFD diagrams.
+* I gave some ideas about the database of our website.
 * I wrote the Meeting Report 10.
