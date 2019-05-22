@@ -53,7 +53,7 @@
 * I wrote the Meeting Report 5.
 
 ***
-### ** Week 6**
+### **Week 6**
 * For this week I wrote the Meeting Report.
 * We had a discussion about our work in those diagrams.
 * I got familiar with State, Active and DFD diagrams
@@ -67,3 +67,24 @@
 * I finished and uploaded Sequence Diagrams of Admin, Cooker, Waiter, Bartender, Supplier, Employee and Accountant.
 * My duty was to collect all Diagrams of each team member and to put them in one folder together in order to check them correctly and to upload them on GitHub.
 * I wrote the Meeting Report 7.
+
+***
+### **Week 8**
+* I gave some ideas about the database of our website.
+* I worked about Draft 2.
+* I completed my work during the deadline.
+* I wrote the Meeting Report 8.
+
+***
+### **Week 9**
+* I collected and uploaded the Requirement Specification Draft 2.
+* I finished all of my duties related with our project.
+* I was in charge of DFD and State Diagrams.
+* I wrote the Meeting Report 9. 
+
+***
+### **Week 10**
+* I edited the document.
+* I printed out Draft 2.
+* I finished my diagrams and helped the others to upload their work on GitHub.
+* I wrote the Meeting Report 10.
