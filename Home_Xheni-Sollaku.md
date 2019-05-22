@@ -84,7 +84,7 @@
 * I have the duty to do the DFD diagrams till level 4 with the two other members of the group.
 * I started to have a more detailed research about my diagram and to mark out the things that will help me to do the DFD diagram.
 * I collected most of the data that needs me to fulfill the requirements of the DFD diagrams.
-* Eneida wrote the meeting report 5.
+* Eneida wrote the meeting report 7.
 * We planned our next meeting.
 
 
@@ -94,7 +94,7 @@
 * Xheni, Eneida and Visara had the duty of creating DFD digram (till level 4).
 * We discussed to conclude our extended scenarios and use cases.
 * I have proposed some extra use cases and have started to fullfill the DFD diagrams according to use cases and scenarios.
-* Eneida wrote meeting report6.
+* Eneida wrote meeting report8.
 * We planned our next meeting.
 
 **Week 9 (09/05/2019 - 15/05/2019)**
@@ -104,7 +104,7 @@
 * I finished and upload Component diagrams.
 * I fulfilled and upload the ERD diagram.
 * I used the web page draw.io to do my duties.
-* I wrote the week7.
+* I wrote the week9.
 
 **Week 10 (16/05/2019 - 22/05/2019)**
 * This week we finished and printed out the software engineering extended requirements second draft.
