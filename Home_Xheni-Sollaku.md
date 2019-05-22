@@ -68,8 +68,16 @@
 * I read selab and uses cases and gave my idea to solve the cases.
 * I started to do some research and to divide work for fulfillment of our diagrams.
 
+**Week 5 (11/04/2019 - 18/04/2019)**
+* Midterm week
 
-**Week 5 (24/04/2019 - 01/05/2019)**
+**Week 6 (19/04/2019 - 24/04/2019)**
+* This week we have discussions about our diagrams.
+* I got interested if everyone could handle their duties.
+* I interested were we are so far.
+* Chose draw.io to use in order to do my diagrams.
+
+**Week 7 (24/04/2019 - 01/05/2019)**
 * This week we discussed what we have done so far and what is to be done till the next meeting.
 * We discussed about this phase of our project and how to separate the duties for the uml diagrams that needs to be accomplish.
 * We decide that state diagrams and activity diagrams and ERD diagrams will be accomplish by Kei and Erlbin. Eneida, Visara and Xheni will do the DFD diagrams (4 levels).
@@ -80,7 +88,7 @@
 * We planned our next meeting.
 
 
-**Week 6 (02/05/2019-08/05/2019)**
+**Week 8 (02/05/2019-08/05/2019)**
 * This week we discussed about our diagrams, where we are, what have we done so far.
 * Kei and Erblin has the duty of forming the state and active diagrams.
 * Xheni, Eneida and Visara had the duty of creating DFD digram (till level 4).
@@ -89,7 +97,7 @@
 * Eneida wrote meeting report6.
 * We planned our next meeting.
 
-**Week 7 (09/05/2019 - 13/05/2019)**
+**Week 9 (09/05/2019 - 15/05/2019)**
 * We concluded our Uml diagrams and extended use cases and scenarios.
 * We completed our draft2.
 * I have finished all DFD diagrams(sketches).
@@ -97,3 +105,16 @@
 * I fulfilled and upload the ERD diagram.
 * I used the web page draw.io to do my duties.
 * I wrote the week7.
+
+**Week 10 (16/05/2019 - 22/05/2019)**
+* This week we finished and printed out the software engineering extended requirements second draft.
+* We completed all the diagrams and extended user cases and scenarios.
+* I updated the second draft.
+* Due to their review of their work Eneida upload again the draft 2.
+* Kei and Erblin completed all their works activity diagrams, state diagrams.
+* Visara worked on te object diagrams, class diagrams and collaboration diagrams. 
+* Eneida helped me to do i draw.io the dfd diagrams, also did the sequence diagrams.
+* I did all the DFD diagrams (sketches on the paper, eneida helped me to put them on draw.io), I did the ERD diagram and I 
+  also did the Component diagram.
+* Eneida wrote the meeting report 10.
+* We planned our next meeting.
