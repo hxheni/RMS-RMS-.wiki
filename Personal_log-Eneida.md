@@ -88,7 +88,7 @@
 ***
 ### **Week 10**
 * I edited the document folder.
-* I review and uploaded again draft 2.
+* I reviewed and uploaded again draft 2.
 * I worked with Xheni about DFD diagrams.
 * I gave some ideas about the database of our website.
 * I wrote the Meeting Report 10.
