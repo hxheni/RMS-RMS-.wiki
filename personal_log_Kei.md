@@ -41,7 +41,16 @@ Week 5
 
 * MIDTERM WEEK
 
-Week 6 
+Week 6
+
+* This week we discussed abou the diagrams.
+* I talked with Xheni for the duties that i was obligate to start searching.
+* We are trying to see tutorial about draw.io program so in this case i m preparing my self for the diagrams
+* This program was the easiest one and the most practical for all the group.
+* We all discussed that this was the best way to continue ahead.
+* We planned our next metting.
+
+Week 7 
 
 * This week all our team discussed for what we worked till today and how our progress is going to continue.
 * In more details we tried to separate our duties for this week
@@ -49,28 +58,36 @@ Week 6
 * Me and Erblin have to do the state diagram, activity diagram and Erd Diagrams and the other part of the group have to do DFD diagrams (4 level).
 * I started to do some research for the diagrams so i think that this research is going to be helpful for me.
 * I also collected information so it is going to be easier for me.
-* Eneida wrote our meeting report 5.
+* Eneida wrote our meeting report 7.
 * We together planned our next meeting.
 
-Week 7
+Week 8
 
 * This week we discussed about the diagrams that we are working for.
 * Me and Erblin are taking care of state diagram , activity diagram and Erd diagram.
 * we are trying to clear this sector so the other part of the group can continue with the DFD diagrams (level 4).
 * i made a lot of researches for diagrams but it s a little bit hard to procced on this diagrams.
 * The problem is that we are finding some problems in this category.
-* Eneida is going to write the report 6 this days.
+* Eneida is going to write the report 8 this days.
 * we planned to meet tomorrow so we can connect the work the we did.
 
-Week 8
+Week 9
 
 * We completed our draft 2.
-* i wrote the week 7.
+* i wrote the week 9.
 * I finished my duties for state diagram, activity diagram and Erd diagram.
 * I used the web page draw.io for the diagrams.
 * We concluded our UML diagrams and extended use cases and scenarios.
 * I sent all my work to Xheni so she can upload that.
- 
+  
+Week 10
+* This week all my group finishied and printed all the materials that that we did so far for the second draft.
+* We solve all the diagrams , scenarios, and extended user case.
+* i and Erblin finishied all the work for State diagram and activity diagram.
+* We did all the diagrams with draw.io program.
+* We discussed with our team for the points that during this draft we saw problems.
+* Eneida wrote the meeting report.
+* we planned our next meeting.
 
 
 
