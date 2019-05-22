@@ -37,7 +37,11 @@ WeeK 4
 * I got some skills in all the types of the diagrams that we discussed, i searches for the SELAB and use cases so in this way i can be prepared for what i`m going to do this week.
 * i gave my ideas for this part of the work that we are going to do this week.
 
-Week 5 
+Week 5
+
+* MIDTERM WEEK
+
+Week 6 
 
 * This week all our team discussed for what we worked till today and how our progress is going to continue.
 * In more details we tried to separate our duties for this week
@@ -48,7 +52,7 @@ Week 5
 * Eneida wrote our meeting report 5.
 * We together planned our next meeting.
 
-Week 6
+Week 7
 
 * This week we discussed about the diagrams that we are working for.
 * Me and Erblin are taking care of state diagram , activity diagram and Erd diagram.
@@ -58,7 +62,7 @@ Week 6
 * Eneida is going to write the report 6 this days.
 * we planned to meet tomorrow so we can connect the work the we did.
 
-Week 7
+Week 8
 
 * We completed our draft 2.
 * i wrote the week 7.
