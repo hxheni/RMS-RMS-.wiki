@@ -49,25 +49,33 @@ Week 4
 * I made my four personal log. 
 * We scheduled the next meetting.
 
-Week 5 
+Week 5
+* Midterm Exam Week
 
-* In the week 5 we conducted our fifth meeting at one coffe of the city.
+Week 6
+* We arranged a meeting to talk about all the dutties we have concluded so far. We reviewed our work
+* We asked each other different questions to find out how we are progressing with the subject 
+* I chose draw.io as an website for the designing of my diagrams
+
+Week 7 
+
+* In the week 7 we conducted our sixth meeting at one coffe of the city.
 * After discussing about our dutties, we decided that me and Kei will take care for the Activity Diagrams, State Diagrams and ERD Diagrams, while Visara, Xheni and Eneida will take care about the 4 levels of DFD Diagrams.
 * Me and Kei started giving ideas and drawing in paper some sketches about how the activity and state diagrams are going to be modeled.
 * I browsed some slides and tutorials on the internet about uml diagrams and now I think I'm getting familiar with it because it's going very well with the building of our diagrams.
 * I made my fifth personal log.
 * We scheduled the next meeting.
 
-Week 6
+Week 8
 
-* In the week 6 we conducted our sixth meeting. 
+* In the week 8 we conducted our seventh meeting. 
 * After professor told us that we had to add extended user scenarios despite the uml diagrams, we worked all together and made a lot of user scenarios to simplify much more the development of our project.
 * Right now I am working with ERD Diagram, it's harder than other diagrams but Kei is helping me so until Sunday, which is the deadline day, everything will be ready and allright.
 * Also I am browsing some slides on the Database Management System subject that we have studied last year, and it is resulting very helpful for the build of the diagrams.
 * I made my sixth personal log.
 * We scheduled the next meeting.
 
-Week 7
+Week 9
 
 * We concluded our UML diagrams and extended use cases and the whole scenarios.
 * We completed our draft 2.
@@ -78,5 +86,14 @@ Week 7
 * I edited the draft 2 document.
 * We met together in the coffee to compare our diagrams and to improve those.
 * We scheduled the next meeting.
+
+Week 10
+* This week we finished and printed out the software engineering extended requirements second draft.
+* I completed all the activity diagrams and extended user cases and scenarios.
+* I updated the second draft with my respective diagrams
+* I helped Kei with State Diagrams
+* He helped me with Activity Diagrams
+* I reviewed my work and I'm starting to correct my diagrams as professor told us
+* We planned our next meeting.
 
  
