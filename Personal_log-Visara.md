@@ -122,4 +122,18 @@ Week 10 (16/05/2019 - 22/05/2019)
 * I created the personal log for the 10th week.  
 
 
+Week 11 (23/05/2019- 29/05/2019)
+
+* This week we have worked on the code of the program of our project.
+
+* Everyone of us had his own duty/part to finish.
+
+* I gave some ideas, what and how is the best way of doing the project.
+
+* I also worked with the database of the system we are creating.
+
+* We also made some correction of the drafts that we had uploaded before.
+
+* I created the personal log for the 11th week.
+
 
