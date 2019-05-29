@@ -126,7 +126,7 @@ Week 11 (23/05/2019- 29/05/2019)
 
 * This week we have worked on the code of the program of our project.
 
-* Everyone of us had his own duty/part to finish.
+* Everyone of us has had his own duty/part to finish.
 
 * I gave some ideas, what and how is the best way of doing the project.
 
