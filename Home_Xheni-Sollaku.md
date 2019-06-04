@@ -133,6 +133,7 @@
 **Week 12 (30/05/2019 - 05/06/2019)**
 * This week we discussed about our project, where we were and what is left to do.
 * I fulfilled the personal submission template.
+* I made the deployment diagram.
 
 
 
