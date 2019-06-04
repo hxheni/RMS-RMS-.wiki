@@ -124,10 +124,15 @@
 * This week we worked with the code.
 * We decided for the program that we will use and the program language.
 * we reviewed the requirements specifications to do further our tasks.
+* the part of the code will be by using spring and angular.
+* Worked on the code of the program of our project.
+* Worked with the database of the system we are creating.
 * Eneida wrote meeting report11.
 * We planned our next meeting.
 
 **Week 12 (30/05/2019 - 05/06/2019)**
 * This week we discussed about our project, where we were and what is left to do.
+* I fulfilled the personal submission template.
+
 
 
