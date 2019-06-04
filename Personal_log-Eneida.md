@@ -102,5 +102,5 @@
 ***
 ### **Week 12**
 * We discussed about the final conclusions about the project.
-* I edited user scenarios 
+* I edited user scenarios US_01,US_02 etc
 * I wrote the meeting Report 12
