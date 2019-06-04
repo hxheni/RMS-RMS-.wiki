@@ -92,3 +92,14 @@
 * I worked with Xheni about DFD diagrams.
 * I gave some ideas about the database of our website.
 * I wrote the Meeting Report 10.
+
+***
+### **Week 11**
+For this week we were focused in the code.
+We worked together to make something functional.
+I wrote the meeting Report 11.
+
+***
+### **Week 12**
+We discussed about the final conclusions about the project.
+I wrote the meeting Report 12
