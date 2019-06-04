@@ -118,3 +118,16 @@
   also did the Component diagram.
 * Eneida wrote the meeting report 10.
 * We planned our next meeting.
+
+
+**Week 11 (23/05/2019 - 29/05/2019)**
+* This week we worked with the code.
+* We decided for the program that we will use and the program language.
+* we reviewed the requirements specifications to do further our tasks.
+* Eneida wrote meeting report11.
+* We planned our next meeting.
+
+**Week 12 (30/052019 - 05/06/2019)**
+* This week we discussed about our project, where we were and what is left to do.
+
+
