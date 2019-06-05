@@ -90,7 +90,20 @@ Week 10
 * we planned our next meeting.
 
 Week 11
-* 
+* This week all of us worked with the code of the program.
+* We decided for the program that the program language that we were going to use is Spring Boot.
+* I fixed the state diagrams and started to help Erblin with Activity diagrams.
+* we worked on the code for creating the classes.
+* we worked with the database of the system that we created.
+* Eneida wrote the meeting report 11.
+* we planned our next meeting.
+
+Week 12
+* This week we discussed about our project what we did and what we are going to present during the class.
+* i fullfulled the personal submission template.
+* i fixed some parts of my duties so i put everything mine ready to present.
+
+
 
 
 
