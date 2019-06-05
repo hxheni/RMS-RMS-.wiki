@@ -134,6 +134,9 @@
 * This week we discussed about our project, where we were and what is left to do.
 * I fulfilled the personal submission template.
 * I made the deployment diagram.
+* Eneida wrote meeting report12.
+
+
 
 
 
